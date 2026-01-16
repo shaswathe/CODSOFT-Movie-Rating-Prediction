@@ -19,7 +19,7 @@ This project focuses on exploratory data analysis (EDA) of Indian movies using d
 5. Data visualization using Matplotlib
 6. Interpretation of insights
 
-##📈 Key Insights
+## 📈 Key Insights
 - Majority of Indian movies fall between IMDb ratings of 6–8
 - Drama is the most prevalent genre
 - Movie production increased significantly after 2010
