@@ -1,0 +1,8 @@
+# Step - 1 (Installing the packages)
+
+pip install pandas numpy matplotlib seaborn scikit-learn
+
+# Step - 2 (Importing the packages)
+
+import pandas as pd
+import matplotlib.pyplot as plt
